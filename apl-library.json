@@ -1,0 +1,20 @@
+{
+  "name": "igraph",
+  "package": "igraph",
+  "version": "1.0.0",
+  "title": "مكتبة igraph — الرسوم البيانية للغة APL",
+  "description": "الرسوم البيانية. كلمات عربية للغة APL تلف حزمة igraph.",
+  "entry": "igraph_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "igraph"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "igraph"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-igraph"
+}
